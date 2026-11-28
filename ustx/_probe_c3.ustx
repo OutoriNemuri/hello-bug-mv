@@ -1,0 +1,779 @@
+name: New Project
+comment: ""
+output_dir: Vocal
+cache_dir: UCache
+ustx_version: "0.10"
+bpm: 120
+beat_per_bar: 4
+beat_unit: 4
+expressions:
+  dyn:
+    name: dynamics (curve)
+    abbr: dyn
+    type: Curve
+    min: -240
+    max: 120
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  pitd:
+    name: pitch deviation (curve)
+    abbr: pitd
+    type: Curve
+    min: -1200
+    max: 1200
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  clr:
+    name: voice color
+    abbr: clr
+    type: Options
+    min: 0
+    max: -1
+    default_value: 0
+    is_flag: false
+    options: []
+    skip_output_if_default: false
+  eng:
+    name: resampler engine
+    abbr: eng
+    type: Options
+    min: 0
+    max: 1
+    default_value: 0
+    is_flag: false
+    options:
+    - ""
+    - worldline
+    skip_output_if_default: false
+  vel:
+    name: velocity
+    abbr: vel
+    type: Numerical
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  vol:
+    name: volume
+    abbr: vol
+    type: Numerical
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  atk:
+    name: attack
+    abbr: atk
+    type: Numerical
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  dec:
+    name: decay
+    abbr: dec
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  gen:
+    name: gender
+    abbr: gen
+    type: Numerical
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: true
+    flag: g
+    skip_output_if_default: false
+  genc:
+    name: gender (curve)
+    abbr: genc
+    type: Curve
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  bre:
+    name: breath
+    abbr: bre
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: true
+    flag: B
+    skip_output_if_default: false
+  brec:
+    name: breathiness (curve)
+    abbr: brec
+    type: Curve
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  lpf:
+    name: lowpass
+    abbr: lpf
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: true
+    flag: H
+    skip_output_if_default: false
+  norm:
+    name: normalize
+    abbr: norm
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 86
+    is_flag: true
+    flag: P
+    skip_output_if_default: false
+  mod:
+    name: modulation
+    abbr: mod
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  mod+:
+    name: modulation plus
+    abbr: mod+
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  alt:
+    name: alternate
+    abbr: alt
+    type: Numerical
+    min: 0
+    max: 16
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  dir:
+    name: direct
+    abbr: dir
+    type: Options
+    min: 0
+    max: 1
+    default_value: 0
+    is_flag: false
+    options:
+    - off
+    - on
+    skip_output_if_default: false
+  shft:
+    name: tone shift
+    abbr: shft
+    type: Numerical
+    min: -36
+    max: 36
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  shfc:
+    name: tone shift (curve)
+    abbr: shfc
+    type: Curve
+    min: -1200
+    max: 1200
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  tenc:
+    name: tension (curve)
+    abbr: tenc
+    type: Curve
+    min: -100
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  voic:
+    name: voicing (curve)
+    abbr: voic
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 100
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  clry:
+    name: voice color y
+    abbr: clry
+    type: Options
+    min: 0
+    max: -1
+    default_value: 0
+    is_flag: false
+    options: []
+    skip_output_if_default: false
+  xsy:
+    name: cross synthesis (curve)
+    abbr: xsy
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  grwc:
+    name: growl (curve)
+    abbr: grwc
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  rpit:
+    name: rendered pitch (masked curve)
+    abbr: rpit
+    type: MaskedCurve
+    min: 2400
+    max: 10800
+    default_value: 6000
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  pito:
+    name: pitch override (masked curve)
+    abbr: pito
+    type: MaskedCurve
+    min: 2400
+    max: 10800
+    default_value: 6000
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+exp_selectors:
+- dyn
+- pitd
+- clr
+- eng
+- vel
+- vol
+- atk
+- dec
+- gen
+- bre
+exp_primary: 0
+exp_secondary: 1
+key: 0
+time_signatures:
+- bar_position: 0
+  beat_per_bar: 4
+  beat_unit: 4
+tempos:
+- position: 0
+  bpm: 168
+tracks:
+- singer: 重音テト OU用日本語統合ライブラリー
+  phonemizer: OpenUtau.Plugin.Builtin.JapanesePresampPhonemizer
+  renderer_settings:
+    renderer: WORLDLINE-R
+  track_name: Teto
+  track_color: Green
+  mute: false
+  solo: false
+  volume: 0
+  pan: 0
+  track_expressions: []
+  voice_color_names:
+  - ""
+  - "エッジ - Vocal fry"
+  - "力み - Strain"
+  - "叫び - Shout"
+  - "囁き - Whisper"
+  - "弱 - Weak"
+  - "滑らか - Smooth"
+voice_parts:
+- duration: -192000
+  name: Vocal
+  comment: ""
+  track_no: 0
+  position: 0
+  notes:
+  - position: 0
+    duration: 240
+    tone: 66
+    lyric: "は"
+    pitch:
+      data:
+      - {x: -55.0, y: -5.0, shape: io}
+      - {x: 70.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 5, drift: 2, vol_link: 100}
+    tuning: -5
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 240
+    duration: 240
+    tone: 68
+    lyric: "ろ"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 18, drift: -2, vol_link: 100}
+    tuning: 1
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 480
+    duration: 240
+    tone: 69
+    lyric: "ー"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 8, drift: 1, vol_link: 100}
+    tuning: -4
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 720
+    duration: 240
+    tone: 69
+    lyric: "ば"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 17, drift: -3, vol_link: 100}
+    tuning: -5
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 960
+    duration: 480
+    tone: 71
+    lyric: "ぐ"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 247.1, y: 0.0, shape: io}
+      - {x: 397.1, y: -7.0, shape: o}
+      snap_first: false
+    vibrato: {length: 60, period: 162, depth: 24, in: 28, out: 32, shift: 16, drift: 3, vol_link: 100}
+    tuning: -6
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 1500
+    duration: 240
+    tone: 71
+    lyric: "ぼ"
+    pitch:
+      data:
+      - {x: -55.0, y: -5.0, shape: io}
+      - {x: 70.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 3, drift: -2, vol_link: 100}
+    tuning: -6
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 1740
+    duration: 240
+    tone: 73
+    lyric: "く"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 19, drift: 1, vol_link: 100}
+    tuning: -1
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 1980
+    duration: 240
+    tone: 73
+    lyric: "は"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 5, drift: 1, vol_link: 100}
+    tuning: 6
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 2220
+    duration: 240
+    tone: 71
+    lyric: "こ"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 13, drift: -3, vol_link: 100}
+    tuning: -1
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 2460
+    duration: 240
+    tone: 71
+    lyric: "こ"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 13, drift: -2, vol_link: 100}
+    tuning: -1
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 2700
+    duration: 240
+    tone: 69
+    lyric: "に"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 9, drift: 3, vol_link: 100}
+    tuning: -3
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 2940
+    duration: 240
+    tone: 69
+    lyric: "い"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 7, drift: 3, vol_link: 100}
+    tuning: 4
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 3180
+    duration: 660
+    tone: 68
+    lyric: "る"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 381.1, y: 0.0, shape: io}
+      - {x: 531.1, y: -7.0, shape: o}
+      snap_first: false
+    vibrato: {length: 60, period: 162, depth: 24, in: 28, out: 32, shift: 18, drift: 0, vol_link: 100}
+    tuning: 0
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 3840
+    duration: 240
+    tone: 71
+    lyric: "け"
+    pitch:
+      data:
+      - {x: -55.0, y: -5.0, shape: io}
+      - {x: 70.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 15, drift: 2, vol_link: 100}
+    tuning: -4
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 4080
+    duration: 240
+    tone: 71
+    lyric: "せ"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 6, drift: 0, vol_link: 100}
+    tuning: -1
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 4320
+    duration: 240
+    tone: 75
+    lyric: "な"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 19, drift: 3, vol_link: 100}
+    tuning: 4
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 4560
+    duration: 240
+    tone: 73
+    lyric: "い"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 7, drift: -3, vol_link: 100}
+    tuning: -5
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 4800
+    duration: 240
+    tone: 75
+    lyric: "お"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 17, drift: 1, vol_link: 100}
+    tuning: 2
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 5040
+    duration: 240
+    tone: 75
+    lyric: "と"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 8, drift: 2, vol_link: 100}
+    tuning: -5
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 5280
+    duration: 360
+    tone: 75
+    lyric: "で"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 157.9, y: 0.0, shape: io}
+      - {x: 307.9, y: -7.0, shape: o}
+      snap_first: false
+    vibrato: {length: 60, period: 162, depth: 24, in: 28, out: 32, shift: 2, drift: 1, vol_link: 100}
+    tuning: -3
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 5700
+    duration: 240
+    tone: 75
+    lyric: "な"
+    pitch:
+      data:
+      - {x: -55.0, y: -5.0, shape: io}
+      - {x: 70.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 19, drift: 1, vol_link: 100}
+    tuning: 4
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 5940
+    duration: 240
+    tone: 75
+    lyric: "ま"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 0, drift: -3, vol_link: 100}
+    tuning: -2
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 6180
+    duration: 240
+    tone: 75
+    lyric: "え"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 1, drift: 0, vol_link: 100}
+    tuning: 4
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 6420
+    duration: 240
+    tone: 73
+    lyric: "を"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 15, drift: 2, vol_link: 100}
+    tuning: 1
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 6660
+    duration: 240
+    tone: 75
+    lyric: "さ"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 2, drift: -1, vol_link: 100}
+    tuning: 4
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 6900
+    duration: 240
+    tone: 71
+    lyric: "け"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 208.6, y: 0.0, shape: io}
+      snap_first: false
+    vibrato: {length: 45, period: 172, depth: 16, in: 35, out: 40, shift: 15, drift: 3, vol_link: 100}
+    tuning: -4
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  - position: 7140
+    duration: 540
+    tone: 71
+    lyric: "ぶ"
+    pitch:
+      data:
+      - {x: -40.0, y: 0.0, shape: io}
+      - {x: 291.8, y: 0.0, shape: io}
+      - {x: 441.8, y: -7.0, shape: o}
+      snap_first: false
+    vibrato: {length: 60, period: 162, depth: 24, in: 28, out: 32, shift: 1, drift: 1, vol_link: 100}
+    tuning: -3
+    phoneme_expressions:
+    - index: 0
+      abbr: clr
+      value: 3
+    phoneme_overrides: []
+  curves:
+  - abbr: dyn
+    xs: [0, 7680]
+    ys: [-62, -62]
+  - abbr: pitd
+    xs: [0, 240, 7200, 7680]
+    ys: [0, 0, -20, -35]
+  masked_curves: []

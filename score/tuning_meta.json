@@ -1,0 +1,55 @@
+{
+ "notes": 702,
+ "sections": {
+  "Intro": {
+   "color": "囁き - Whisper",
+   "dyn": -45,
+   "lines": 1
+  },
+  "A1": {
+   "color": "",
+   "dyn": -40,
+   "lines": 8
+  },
+  "B1": {
+   "color": "力み - Strain",
+   "dyn": -20,
+   "lines": 4
+  },
+  "C1": {
+   "color": "力み - Strain",
+   "dyn": -6,
+   "lines": 8
+  },
+  "A2": {
+   "color": "",
+   "dyn": -36,
+   "lines": 8
+  },
+  "B2": {
+   "color": "力み - Strain",
+   "dyn": -12,
+   "lines": 4
+  },
+  "C2": {
+   "color": "力み - Strain",
+   "dyn": -2,
+   "lines": 8
+  },
+  "Bridge": {
+   "color": "弱 - Weak",
+   "dyn": -46,
+   "lines": 4
+  },
+  "C3": {
+   "color": "叫び - Shout",
+   "dyn": -2,
+   "lines": 8
+  },
+  "Outro": {
+   "color": "囁き - Whisper",
+   "dyn": -42,
+   "lines": 2
+  }
+ }
+}

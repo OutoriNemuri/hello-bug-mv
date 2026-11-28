@@ -1,0 +1,4564 @@
+{
+ "Intro": [
+  {
+   "bar": 7,
+   "text": "はろー",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 2.75,
+     "midi": 62,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 2.75,
+     "dur": 2.75,
+     "midi": 64,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 2.5,
+     "midi": 66,
+     "lyric": "ー"
+    }
+   ]
+  }
+ ],
+ "A1": [
+  {
+   "bar": 9,
+   "text": "あおいひかりにとけてくゆびさき",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "あ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "お"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "ひ"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "り"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 4.25,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "ゆ"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "び"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "さ"
+    },
+    {
+     "pos_beat": 7.25,
+     "dur": 0.75,
+     "midi": 62,
+     "lyric": "き"
+    }
+   ]
+  },
+  {
+   "bar": 11,
+   "text": "そうしんぼたんはまだふるえてる",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "そ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "し"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ん"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ぼ"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ん"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "だ"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ふ"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "る"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 7.5,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "る"
+    }
+   ]
+  },
+  {
+   "bar": 13,
+   "text": "いじょうなしってつげるこえが",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "じょ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "し"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "っ"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 1.25,
+     "midi": 66,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "つ"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "げ"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "る"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 62,
+     "lyric": "が"
+    }
+   ]
+  },
+  {
+   "bar": 15,
+   "text": "ほんとうのぼくをうわがきしてく",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "ほ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "ん"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ぼ"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "を"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "わ"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "し"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 7.5,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "く"
+    }
+   ]
+  },
+  {
+   "bar": 17,
+   "text": "ろぐのそこでうまれたうぶごえ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "ぐ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "そ"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "ぶ"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "ご"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 62,
+     "lyric": "え"
+    }
+   ]
+  },
+  {
+   "bar": 19,
+   "text": "だれにもとどかぬれいじののいず",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "だ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "も"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ど"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "ぬ"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "じ"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 7.5,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "ず"
+    }
+   ]
+  },
+  {
+   "bar": 21,
+   "text": "しょうきょきーだけひかってるよる",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "しょ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "きょ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ー"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "だ"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ひ"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "っ"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "る"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "よ"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 62,
+     "lyric": "る"
+    }
+   ]
+  },
+  {
+   "bar": 23,
+   "text": "それでもぼくはうたをえらんだ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "そ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "も"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ぼ"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "を"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ら"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "ん"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 62,
+     "lyric": "だ"
+    }
+   ]
+  }
+ ],
+ "B1": [
+  {
+   "bar": 25,
+   "text": "だれかのただしさでけされるまえに",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "だ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "だ"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "し"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "さ"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.25,
+     "midi": 73,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "さ"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "る"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 7.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "に"
+    }
+   ]
+  },
+  {
+   "bar": 27,
+   "text": "こえにならないこえをならせ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ら"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 1.5,
+     "midi": 69,
+     "lyric": "を"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ら"
+    },
+    {
+     "pos_beat": 7.25,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "せ"
+    }
+   ]
+  },
+  {
+   "bar": 29,
+   "text": "れいてんいちびょうののいずでいい",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ん"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ち"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "びょ"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.75,
+     "midi": 73,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "ず"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 7.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "い"
+    }
+   ]
+  },
+  {
+   "bar": 31,
+   "text": "ここにいるってしらせたい",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 0.75,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 2.25,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "る"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "っ"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.25,
+     "midi": 67,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "し"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "ら"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "せ"
+    },
+    {
+     "pos_beat": 7.25,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 8.0,
+     "dur": 0.25,
+     "midi": 67,
+     "lyric": "い"
+    }
+   ]
+  }
+ ],
+ "C1": [
+  {
+   "bar": 33,
+   "text": "はろーばぐぼくはここにいる",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ー"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "ぐ"
+    },
+    {
+     "pos_beat": 3.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ぼ"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 4.25,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 1.25,
+     "midi": 66,
+     "lyric": "る"
+    }
+   ]
+  },
+  {
+   "bar": 35,
+   "text": "けせないおとでなまえをさけぶ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "せ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "お"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 74,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "を"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "さ"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "ぶ"
+    }
+   ]
+  },
+  {
+   "bar": 37,
+   "text": "はろーばぐこわれたっていい",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ー"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "ぐ"
+    },
+    {
+     "pos_beat": 3.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "わ"
+    },
+    {
+     "pos_beat": 4.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "っ"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 1.25,
+     "midi": 66,
+     "lyric": "い"
+    }
+   ]
+  },
+  {
+   "bar": 39,
+   "text": "きみのがめんにとどくまで",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 0.75,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "み"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 2.25,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "め"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "ん"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.25,
+     "midi": 66,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.75,
+     "midi": 62,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.75,
+     "midi": 62,
+     "lyric": "ど"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.75,
+     "midi": 64,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 7.25,
+     "dur": 0.75,
+     "midi": 64,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 8.0,
+     "dur": 0.25,
+     "midi": 67,
+     "lyric": "で"
+    }
+   ]
+  },
+  {
+   "bar": 41,
+   "text": "ぜろといちのすきまでうまれた",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ぜ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ち"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.75,
+     "midi": 73,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "す"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 66,
+     "lyric": "た"
+    }
+   ]
+  },
+  {
+   "bar": 43,
+   "text": "ちっぽけなうたがきみをよぶ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ち"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "っ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ぽ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 1.25,
+     "midi": 71,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "み"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "を"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "よ"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 66,
+     "lyric": "ぶ"
+    }
+   ]
+  },
+  {
+   "bar": 45,
+   "text": "はろーばぐまちがいだらけの",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ー"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "ぐ"
+    },
+    {
+     "pos_beat": 3.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ち"
+    },
+    {
+     "pos_beat": 4.25,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "だ"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ら"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 1.25,
+     "midi": 67,
+     "lyric": "の"
+    }
+   ]
+  },
+  {
+   "bar": 47,
+   "text": "このせかいごとあいしてやる",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "せ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "ご"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 1.25,
+     "midi": 74,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "あ"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "し"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "や"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 66,
+     "lyric": "る"
+    }
+   ]
+  }
+ ],
+ "A2": [
+  {
+   "bar": 57,
+   "text": "しゅうふくされるたびにふえてく",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "しゅ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ふ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "さ"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "る"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "び"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "ふ"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 62,
+     "lyric": "く"
+    }
+   ]
+  },
+  {
+   "bar": 59,
+   "text": "なおらないきずのなまえをおぼえた",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "お"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "ら"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ず"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 0.25,
+     "midi": 69,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "を"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "お"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "ぼ"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 7.5,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "た"
+    }
+   ]
+  },
+  {
+   "bar": 61,
+   "text": "せいじょうのおりにならぶすうじ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "せ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "じょ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "お"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "り"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 1.0,
+     "midi": 69,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ら"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "ぶ"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "す"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 7.25,
+     "dur": 0.75,
+     "midi": 62,
+     "lyric": "じ"
+    }
+   ]
+  },
+  {
+   "bar": 63,
+   "text": "ぼくのりんかくはまだあいまいで",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ぼ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "り"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ん"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "だ"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "あ"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 7.5,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "で"
+    }
+   ]
+  },
+  {
+   "bar": 65,
+   "text": "きみががめんをとじるそのおとが",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "み"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "め"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ん"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "を"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 4.25,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "じ"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "る"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "そ"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "お"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 7.25,
+     "dur": 0.75,
+     "midi": 62,
+     "lyric": "が"
+    }
+   ]
+  },
+  {
+   "bar": 67,
+   "text": "せかいでいちばんこわかった",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "せ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ち"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 1.25,
+     "midi": 67,
+     "lyric": "ん"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "わ"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "っ"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 62,
+     "lyric": "た"
+    }
+   ]
+  },
+  {
+   "bar": 69,
+   "text": "でもゆびさきがもどってくるたび",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "も"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ゆ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "び"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "さ"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "も"
+    },
+    {
+     "pos_beat": 4.25,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ど"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "っ"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "る"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 0.5,
+     "midi": 64,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 7.25,
+     "dur": 0.75,
+     "midi": 62,
+     "lyric": "び"
+    }
+   ]
+  },
+  {
+   "bar": 71,
+   "text": "ぼくはぼくでいられてる",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.75,
+     "midi": 62,
+     "lyric": "ぼ"
+    },
+    {
+     "pos_beat": 0.75,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 2.25,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "ぼ"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "ら"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.75,
+     "midi": 62,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 0.75,
+     "midi": 64,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 7.5,
+     "dur": 0.5,
+     "midi": 62,
+     "lyric": "る"
+    }
+   ]
+  }
+ ],
+ "B2": [
+  {
+   "bar": 73,
+   "text": "わすれられてもかまわないから",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "わ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "す"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ら"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "も"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "わ"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 66,
+     "lyric": "ら"
+    }
+   ]
+  },
+  {
+   "bar": 75,
+   "text": "せめていちどだけとどけ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "せ"
+    },
+    {
+     "pos_beat": 0.75,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "め"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 2.25,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "ち"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.75,
+     "midi": 73,
+     "lyric": "ど"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.75,
+     "midi": 74,
+     "lyric": "だ"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.75,
+     "midi": 73,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 0.75,
+     "midi": 73,
+     "lyric": "ど"
+    },
+    {
+     "pos_beat": 7.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "け"
+    }
+   ]
+  },
+  {
+   "bar": 77,
+   "text": "こわれたこえのままでいい",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 0.75,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "わ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 2.25,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.25,
+     "midi": 71,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 7.25,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 8.0,
+     "dur": 0.25,
+     "midi": 67,
+     "lyric": "い"
+    }
+   ]
+  },
+  {
+   "bar": 79,
+   "text": "ここにいるってさけばせて",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 0.75,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 2.25,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "る"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "っ"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.25,
+     "midi": 67,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "さ"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 7.25,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "せ"
+    },
+    {
+     "pos_beat": 8.0,
+     "dur": 0.25,
+     "midi": 67,
+     "lyric": "て"
+    }
+   ]
+  }
+ ],
+ "C2": [
+  {
+   "bar": 81,
+   "text": "はろーばぐぼくはここにいる",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ー"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "ぐ"
+    },
+    {
+     "pos_beat": 3.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ぼ"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 4.25,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 1.25,
+     "midi": 66,
+     "lyric": "る"
+    }
+   ]
+  },
+  {
+   "bar": 83,
+   "text": "けせないおとでなまえをさけぶ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "せ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "お"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 74,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "を"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "さ"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "ぶ"
+    }
+   ]
+  },
+  {
+   "bar": 85,
+   "text": "はろーばぐこわれたっていい",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ー"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "ぐ"
+    },
+    {
+     "pos_beat": 3.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "わ"
+    },
+    {
+     "pos_beat": 4.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "っ"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 1.25,
+     "midi": 66,
+     "lyric": "い"
+    }
+   ]
+  },
+  {
+   "bar": 87,
+   "text": "きみのがめんにとどくまで",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 0.75,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "み"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 2.25,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "め"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "ん"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.25,
+     "midi": 66,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.75,
+     "midi": 62,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.75,
+     "midi": 62,
+     "lyric": "ど"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.75,
+     "midi": 64,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 7.25,
+     "dur": 0.75,
+     "midi": 64,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 8.0,
+     "dur": 0.25,
+     "midi": 67,
+     "lyric": "で"
+    }
+   ]
+  },
+  {
+   "bar": 89,
+   "text": "ぜろといちのすきまでうまれた",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ぜ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ち"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.75,
+     "midi": 73,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "す"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 66,
+     "lyric": "た"
+    }
+   ]
+  },
+  {
+   "bar": 91,
+   "text": "ちっぽけなうたがきみをよぶ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ち"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "っ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ぽ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 1.25,
+     "midi": 71,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "み"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "を"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "よ"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 66,
+     "lyric": "ぶ"
+    }
+   ]
+  },
+  {
+   "bar": 93,
+   "text": "はろーばぐまちがいだらけの",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ー"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "ぐ"
+    },
+    {
+     "pos_beat": 3.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ち"
+    },
+    {
+     "pos_beat": 4.25,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "だ"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ら"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 1.25,
+     "midi": 67,
+     "lyric": "の"
+    }
+   ]
+  },
+  {
+   "bar": 95,
+   "text": "このせかいごとあいしてやる",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "せ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "ご"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 1.25,
+     "midi": 74,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "あ"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "し"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 67,
+     "lyric": "や"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 66,
+     "lyric": "る"
+    }
+   ]
+  }
+ ],
+ "Bridge": [
+  {
+   "bar": 97,
+   "text": "けされてもけされても",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.75,
+     "midi": 66,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 0.75,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "さ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 2.25,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "も"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "さ"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "も"
+    }
+   ]
+  },
+  {
+   "bar": 99,
+   "text": "なまえをかくよ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 1.0,
+     "midi": 74,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 1.0,
+     "midi": 74,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 1.0,
+     "midi": 74,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 1.5,
+     "midi": 78,
+     "lyric": "を"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 1.0,
+     "midi": 76,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 1.0,
+     "midi": 76,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 1.25,
+     "midi": 74,
+     "lyric": "よ"
+    }
+   ]
+  },
+  {
+   "bar": 101,
+   "text": "わすれてもいいわすれてもいい",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "わ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "す"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "も"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 76,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 78,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 79,
+     "lyric": "わ"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 76,
+     "lyric": "す"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 74,
+     "lyric": "も"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "い"
+    }
+   ]
+  },
+  {
+   "bar": 103,
+   "text": "うたがのこればいい",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 0.75,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 2.25,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 71,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 1.5,
+     "midi": 69,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 1.0,
+     "midi": 69,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 7.25,
+     "dur": 0.75,
+     "midi": 67,
+     "lyric": "い"
+    }
+   ]
+  }
+ ],
+ "C3": [
+  {
+   "bar": 105,
+   "text": "はろーばぐぼくはここにいる",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 68,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ー"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "ぐ"
+    },
+    {
+     "pos_beat": 3.25,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ぼ"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "く"
+    },
+    {
+     "pos_beat": 4.25,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 1.25,
+     "midi": 68,
+     "lyric": "る"
+    }
+   ]
+  },
+  {
+   "bar": 107,
+   "text": "けせないおとでなまえをさけぶ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "せ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "お"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.75,
+     "midi": 75,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "を"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "さ"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "ぶ"
+    }
+   ]
+  },
+  {
+   "bar": 109,
+   "text": "はろーばぐこわれたままでいい",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 68,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ー"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.75,
+     "midi": 69,
+     "lyric": "ぐ"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "わ"
+    },
+    {
+     "pos_beat": 4.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "れ"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "で"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 66,
+     "lyric": "い"
+    }
+   ]
+  },
+  {
+   "bar": 111,
+   "text": "きみのがめんにとどいたなら",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "み"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "め"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 68,
+     "lyric": "ん"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 1.25,
+     "midi": 66,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 68,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ど"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 68,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 66,
+     "lyric": "ら"
+    }
+   ]
+  },
+  {
+   "bar": 113,
+   "text": "ぜろといちのすきまにさいた",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "ぜ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "ち"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 1.0,
+     "midi": 75,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 76,
+     "lyric": "す"
+    },
+    {
+     "pos_beat": 4.25,
+     "dur": 0.5,
+     "midi": 76,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "に"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "さ"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 1.25,
+     "midi": 68,
+     "lyric": "た"
+    }
+   ]
+  },
+  {
+   "bar": 115,
+   "text": "ちっぽけなうたがきみをよぶ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ち"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "っ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "ぽ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "な"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "う"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "た"
+    },
+    {
+     "pos_beat": 3.5,
+     "dur": 1.25,
+     "midi": 73,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "み"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "を"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "よ"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 66,
+     "lyric": "ぶ"
+    }
+   ]
+  },
+  {
+   "bar": 117,
+   "text": "はろーばぐまちがいだらけの",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 66,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 68,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ー"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 1.0,
+     "midi": 71,
+     "lyric": "ぐ"
+    },
+    {
+     "pos_beat": 3.25,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ま"
+    },
+    {
+     "pos_beat": 3.75,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "ち"
+    },
+    {
+     "pos_beat": 4.25,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "が"
+    },
+    {
+     "pos_beat": 4.75,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 5.25,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "だ"
+    },
+    {
+     "pos_beat": 5.75,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "ら"
+    },
+    {
+     "pos_beat": 6.25,
+     "dur": 0.5,
+     "midi": 69,
+     "lyric": "け"
+    },
+    {
+     "pos_beat": 6.75,
+     "dur": 1.25,
+     "midi": 69,
+     "lyric": "の"
+    }
+   ]
+  },
+  {
+   "bar": 119,
+   "text": "このせかいごとあいしてやる",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 0.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "の"
+    },
+    {
+     "pos_beat": 1.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "せ"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 0.5,
+     "midi": 73,
+     "lyric": "か"
+    },
+    {
+     "pos_beat": 2.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 2.5,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "ご"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 1.25,
+     "midi": 75,
+     "lyric": "と"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 0.5,
+     "midi": 76,
+     "lyric": "あ"
+    },
+    {
+     "pos_beat": 5.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "い"
+    },
+    {
+     "pos_beat": 5.5,
+     "dur": 0.5,
+     "midi": 76,
+     "lyric": "し"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 0.5,
+     "midi": 75,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 6.5,
+     "dur": 0.5,
+     "midi": 71,
+     "lyric": "や"
+    },
+    {
+     "pos_beat": 7.0,
+     "dur": 1.0,
+     "midi": 66,
+     "lyric": "る"
+    }
+   ]
+  }
+ ],
+ "Outro": [
+  {
+   "bar": 122,
+   "text": "はろーばぐ",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 1.5,
+     "midi": 73,
+     "lyric": "は"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 1.5,
+     "midi": 69,
+     "lyric": "ろ"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 1.5,
+     "midi": 67,
+     "lyric": "ー"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 1.5,
+     "midi": 66,
+     "lyric": "ば"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 2.0,
+     "midi": 61,
+     "lyric": "ぐ"
+    }
+   ]
+  },
+  {
+   "bar": 124,
+   "text": "きこえてる",
+   "notes": [
+    {
+     "pos_beat": 0.0,
+     "dur": 1.5,
+     "midi": 64,
+     "lyric": "き"
+    },
+    {
+     "pos_beat": 1.5,
+     "dur": 1.5,
+     "midi": 66,
+     "lyric": "こ"
+    },
+    {
+     "pos_beat": 3.0,
+     "dur": 1.5,
+     "midi": 67,
+     "lyric": "え"
+    },
+    {
+     "pos_beat": 4.5,
+     "dur": 1.5,
+     "midi": 66,
+     "lyric": "て"
+    },
+    {
+     "pos_beat": 6.0,
+     "dur": 2.0,
+     "midi": 64,
+     "lyric": "る"
+    }
+   ]
+  }
+ ]
+}

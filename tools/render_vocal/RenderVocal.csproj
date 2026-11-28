@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <AssemblyName>RenderVocal</AssemblyName>
+    <RootNamespace>RenderVocal</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <EnableDefaultCompileItems>true</EnableDefaultCompileItems>
+    <NoWarn>MSB3277;MSB3243;CS0618</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="C:\Program Files\OpenUTAU\*.dll" Exclude="C:\Program Files\OpenUTAU\System.*.dll;C:\Program Files\OpenUTAU\mscorlib.dll;C:\Program Files\OpenUTAU\netstandard.dll;C:\Program Files\OpenUTAU\WindowsBase.dll;C:\Program Files\OpenUTAU\PresentationCore.dll;C:\Program Files\OpenUTAU\Microsoft.*.dll" />
+  </ItemGroup>
+  <Target Name="CopyNative" AfterTargets="Build">
+    <ItemGroup>
+      <NativeFiles Include="C:\Program Files\OpenUTAU\*.dll" Exclude="C:\Program Files\OpenUTAU\*OpenUtau*.dll" />
+      <ExtraFiles Include="C:\Program Files\OpenUTAU\*.json;C:\Program Files\OpenUTAU\*.deps.json;C:\Program Files\OpenUTAU\*.runtimeconfig.json" />
+    </ItemGroup>
+    <Copy SourceFiles="@(NativeFiles)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" ContinueOnError="true" />
+    <Copy SourceFiles="@(ExtraFiles)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" ContinueOnError="true" />
+  </Target>
+</Project>

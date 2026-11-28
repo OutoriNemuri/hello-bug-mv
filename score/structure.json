@@ -1,0 +1,309 @@
+{
+  "title": "ハロー、バグ",
+  "subtitle": "HELLO, BUG",
+  "artist": "NullP",
+  "vocal": "重音テト",
+  "bpm": 168,
+  "meter": "4/4",
+  "sampleRate": 48000,
+  "secondsPerBar": 1.4285714285714286,
+  "totalBars": 128,
+  "keys": {
+    "main": "B minor",
+    "final": "C# minor",
+    "modulateAtBar": 105
+  },
+  "sections": [
+    {
+      "name": "Intro",
+      "bars": [
+        1,
+        8
+      ],
+      "vocal": "whisper",
+      "chords": [
+        "Bm",
+        "Bm",
+        "G",
+        "G",
+        "D",
+        "D",
+        "A",
+        "A"
+      ],
+      "startBar": 1,
+      "endBar": 8,
+      "startSec": 0,
+      "endSec": 11.429
+    },
+    {
+      "name": "A1",
+      "bars": [
+        9,
+        24
+      ],
+      "vocal": true,
+      "lines": 8,
+      "chords": [
+        "Bm",
+        "Bm",
+        "G",
+        "G",
+        "D",
+        "D",
+        "A",
+        "A",
+        "Bm",
+        "Bm",
+        "G",
+        "G",
+        "Em",
+        "Em",
+        "F#",
+        "F#"
+      ],
+      "startBar": 9,
+      "endBar": 24,
+      "startSec": 11.429,
+      "endSec": 34.286
+    },
+    {
+      "name": "B1",
+      "bars": [
+        25,
+        32
+      ],
+      "vocal": true,
+      "lines": 4,
+      "chords": [
+        "Em",
+        "F#",
+        "G",
+        "A",
+        "Em",
+        "F#",
+        "G",
+        "F#7"
+      ],
+      "startBar": 25,
+      "endBar": 32,
+      "startSec": 34.286,
+      "endSec": 45.714
+    },
+    {
+      "name": "C1",
+      "bars": [
+        33,
+        48
+      ],
+      "vocal": true,
+      "lines": 8,
+      "chords": [
+        "Bm",
+        "Bm",
+        "G",
+        "G",
+        "D",
+        "D",
+        "A",
+        "A",
+        "Bm",
+        "Bm",
+        "G",
+        "G",
+        "Em",
+        "Em",
+        "A",
+        "A"
+      ],
+      "startBar": 33,
+      "endBar": 48,
+      "startSec": 45.714,
+      "endSec": 68.571
+    },
+    {
+      "name": "Interlude",
+      "bars": [
+        49,
+        56
+      ],
+      "vocal": false,
+      "chords": [
+        "Bm",
+        "G",
+        "D",
+        "A",
+        "Bm",
+        "G",
+        "Em",
+        "F#"
+      ],
+      "startBar": 49,
+      "endBar": 56,
+      "startSec": 68.571,
+      "endSec": 80
+    },
+    {
+      "name": "A2",
+      "bars": [
+        57,
+        72
+      ],
+      "vocal": true,
+      "lines": 8,
+      "chords": [
+        "Bm",
+        "Bm",
+        "G",
+        "G",
+        "D",
+        "D",
+        "A",
+        "A",
+        "Bm",
+        "Bm",
+        "G",
+        "G",
+        "Em",
+        "Em",
+        "F#",
+        "F#"
+      ],
+      "startBar": 57,
+      "endBar": 72,
+      "startSec": 80,
+      "endSec": 102.857
+    },
+    {
+      "name": "B2",
+      "bars": [
+        73,
+        80
+      ],
+      "vocal": true,
+      "lines": 4,
+      "chords": [
+        "Em",
+        "F#",
+        "G",
+        "A",
+        "Em",
+        "F#",
+        "G",
+        "A"
+      ],
+      "startBar": 73,
+      "endBar": 80,
+      "startSec": 102.857,
+      "endSec": 114.286
+    },
+    {
+      "name": "C2",
+      "bars": [
+        81,
+        96
+      ],
+      "vocal": true,
+      "lines": 8,
+      "chords": [
+        "Bm",
+        "Bm",
+        "G",
+        "G",
+        "D",
+        "D",
+        "A",
+        "A",
+        "Bm",
+        "Bm",
+        "G",
+        "G",
+        "Em",
+        "Em",
+        "A",
+        "A"
+      ],
+      "startBar": 81,
+      "endBar": 96,
+      "startSec": 114.286,
+      "endSec": 137.143
+    },
+    {
+      "name": "Bridge",
+      "bars": [
+        97,
+        104
+      ],
+      "vocal": true,
+      "lines": 4,
+      "chords": [
+        "Bm",
+        "G",
+        "Em",
+        "F#",
+        "Bm",
+        "G",
+        "Em",
+        "F#7"
+      ],
+      "startBar": 97,
+      "endBar": 104,
+      "startSec": 137.143,
+      "endSec": 148.571
+    },
+    {
+      "name": "C3",
+      "bars": [
+        105,
+        120
+      ],
+      "vocal": true,
+      "lines": 8,
+      "chords": [
+        "C#m",
+        "C#m",
+        "A",
+        "A",
+        "E",
+        "E",
+        "B",
+        "B",
+        "C#m",
+        "C#m",
+        "A",
+        "A",
+        "F#m",
+        "F#m",
+        "B",
+        "B"
+      ],
+      "startBar": 105,
+      "endBar": 120,
+      "startSec": 148.571,
+      "endSec": 171.429
+    },
+    {
+      "name": "Outro",
+      "bars": [
+        121,
+        128
+      ],
+      "vocal": true,
+      "lines": 2,
+      "chords": [
+        "C#m",
+        "A",
+        "E",
+        "B",
+        "C#m",
+        "C#m",
+        "E",
+        "C#m"
+      ],
+      "startBar": 121,
+      "endBar": 128,
+      "startSec": 171.429,
+      "endSec": 182.857
+    }
+  ]
+}

@@ -1,0 +1,2980 @@
+{
+ "Intro": [
+  {
+   "text": "（……ハロー？）",
+   "units": [
+    {
+     "lyric": "ハ",
+     "type": "note"
+    },
+    {
+     "lyric": "ロ",
+     "type": "note"
+    },
+    {
+     "lyric": "ー",
+     "type": "long"
+    }
+   ],
+   "n_notes": 3,
+   "n_chunks": 3
+  }
+ ],
+ "A1": [
+  {
+   "text": "青い光に　溶けてく指先",
+   "units": [
+    {
+     "lyric": "青",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "光",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "溶",
+     "type": "note"
+    },
+    {
+     "lyric": "け",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "く",
+     "type": "note"
+    },
+    {
+     "lyric": "指",
+     "type": "note"
+    },
+    {
+     "lyric": "先",
+     "type": "note"
+    }
+   ],
+   "n_notes": 10,
+   "n_chunks": 10
+  },
+  {
+   "text": "送信ボタンは　まだ震えてる",
+   "units": [
+    {
+     "lyric": "送",
+     "type": "note"
+    },
+    {
+     "lyric": "信",
+     "type": "note"
+    },
+    {
+     "lyric": "ボ",
+     "type": "note"
+    },
+    {
+     "lyric": "タ",
+     "type": "note"
+    },
+    {
+     "lyric": "ン",
+     "type": "note"
+    },
+    {
+     "lyric": "は",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "ま",
+     "type": "note"
+    },
+    {
+     "lyric": "だ",
+     "type": "note"
+    },
+    {
+     "lyric": "震",
+     "type": "note"
+    },
+    {
+     "lyric": "え",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 12
+  },
+  {
+   "text": "「異常なし」って　告げる声が",
+   "units": [
+    {
+     "lyric": "異",
+     "type": "note"
+    },
+    {
+     "lyric": "常",
+     "type": "note"
+    },
+    {
+     "lyric": "な",
+     "type": "note"
+    },
+    {
+     "lyric": "し",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "っ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "告",
+     "type": "note"
+    },
+    {
+     "lyric": "げ",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    },
+    {
+     "lyric": "声",
+     "type": "note"
+    },
+    {
+     "lyric": "が",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 12
+  },
+  {
+   "text": "本当の僕を　上書きしてく",
+   "units": [
+    {
+     "lyric": "本",
+     "type": "note"
+    },
+    {
+     "lyric": "当",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "僕",
+     "type": "note"
+    },
+    {
+     "lyric": "を",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "上",
+     "type": "note"
+    },
+    {
+     "lyric": "書",
+     "type": "note"
+    },
+    {
+     "lyric": "き",
+     "type": "note"
+    },
+    {
+     "lyric": "し",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "く",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  },
+  {
+   "text": "ログの底で　生まれた産声",
+   "units": [
+    {
+     "lyric": "ロ",
+     "type": "note"
+    },
+    {
+     "lyric": "グ",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "底",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "生",
+     "type": "note"
+    },
+    {
+     "lyric": "ま",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    },
+    {
+     "lyric": "産",
+     "type": "note"
+    },
+    {
+     "lyric": "声",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  },
+  {
+   "text": "誰にも届かぬ　0時のノイズ",
+   "units": [
+    {
+     "lyric": "誰",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "も",
+     "type": "note"
+    },
+    {
+     "lyric": "届",
+     "type": "note"
+    },
+    {
+     "lyric": "か",
+     "type": "note"
+    },
+    {
+     "lyric": "ぬ",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "0",
+     "type": "note"
+    },
+    {
+     "lyric": "時",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "ノ",
+     "type": "note"
+    },
+    {
+     "lyric": "イ",
+     "type": "note"
+    },
+    {
+     "lyric": "ズ",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 12
+  },
+  {
+   "text": "消去キーだけ　光ってる夜",
+   "units": [
+    {
+     "lyric": "消",
+     "type": "note"
+    },
+    {
+     "lyric": "去",
+     "type": "note"
+    },
+    {
+     "lyric": "キ",
+     "type": "note"
+    },
+    {
+     "lyric": "ー",
+     "type": "long"
+    },
+    {
+     "lyric": "だ",
+     "type": "note"
+    },
+    {
+     "lyric": "け",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "光",
+     "type": "note"
+    },
+    {
+     "lyric": "っ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    },
+    {
+     "lyric": "夜",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  },
+  {
+   "text": "それでも僕は　歌を選んだ",
+   "units": [
+    {
+     "lyric": "そ",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "も",
+     "type": "note"
+    },
+    {
+     "lyric": "僕",
+     "type": "note"
+    },
+    {
+     "lyric": "は",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "歌",
+     "type": "note"
+    },
+    {
+     "lyric": "を",
+     "type": "note"
+    },
+    {
+     "lyric": "選",
+     "type": "note"
+    },
+    {
+     "lyric": "ん",
+     "type": "note"
+    },
+    {
+     "lyric": "だ",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  }
+ ],
+ "B1": [
+  {
+   "text": "誰かの正しさで　消される前に",
+   "units": [
+    {
+     "lyric": "誰",
+     "type": "note"
+    },
+    {
+     "lyric": "か",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "正",
+     "type": "note"
+    },
+    {
+     "lyric": "し",
+     "type": "note"
+    },
+    {
+     "lyric": "さ",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "消",
+     "type": "note"
+    },
+    {
+     "lyric": "さ",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    },
+    {
+     "lyric": "前",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    }
+   ],
+   "n_notes": 13,
+   "n_chunks": 13
+  },
+  {
+   "text": "声にならない声を　鳴らせ",
+   "units": [
+    {
+     "lyric": "声",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "な",
+     "type": "note"
+    },
+    {
+     "lyric": "ら",
+     "type": "note"
+    },
+    {
+     "lyric": "な",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "声",
+     "type": "note"
+    },
+    {
+     "lyric": "を",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "鳴",
+     "type": "note"
+    },
+    {
+     "lyric": "ら",
+     "type": "note"
+    },
+    {
+     "lyric": "せ",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  },
+  {
+   "text": "0.1秒の　ノイズでいい",
+   "units": [
+    {
+     "lyric": "0",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "1",
+     "type": "note"
+    },
+    {
+     "lyric": "秒",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "ノ",
+     "type": "note"
+    },
+    {
+     "lyric": "イ",
+     "type": "note"
+    },
+    {
+     "lyric": "ズ",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    }
+   ],
+   "n_notes": 10,
+   "n_chunks": 11
+  },
+  {
+   "text": "ここにいるって　知らせたい",
+   "units": [
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    },
+    {
+     "lyric": "っ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "知",
+     "type": "note"
+    },
+    {
+     "lyric": "ら",
+     "type": "note"
+    },
+    {
+     "lyric": "せ",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 12
+  }
+ ],
+ "C1": [
+  {
+   "text": "ハロー、バグ　僕はここにいる",
+   "units": [
+    {
+     "lyric": "ハ",
+     "type": "note"
+    },
+    {
+     "lyric": "ロ",
+     "type": "note"
+    },
+    {
+     "lyric": "ー",
+     "type": "long"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "バ",
+     "type": "note"
+    },
+    {
+     "lyric": "グ",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "僕",
+     "type": "note"
+    },
+    {
+     "lyric": "は",
+     "type": "note"
+    },
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 13
+  },
+  {
+   "text": "消せない音で　名前を叫ぶ",
+   "units": [
+    {
+     "lyric": "消",
+     "type": "note"
+    },
+    {
+     "lyric": "せ",
+     "type": "note"
+    },
+    {
+     "lyric": "な",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "音",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "名",
+     "type": "note"
+    },
+    {
+     "lyric": "前",
+     "type": "note"
+    },
+    {
+     "lyric": "を",
+     "type": "note"
+    },
+    {
+     "lyric": "叫",
+     "type": "note"
+    },
+    {
+     "lyric": "ぶ",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  },
+  {
+   "text": "ハロー、バグ　壊れたっていい",
+   "units": [
+    {
+     "lyric": "ハ",
+     "type": "note"
+    },
+    {
+     "lyric": "ロ",
+     "type": "note"
+    },
+    {
+     "lyric": "ー",
+     "type": "long"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "バ",
+     "type": "note"
+    },
+    {
+     "lyric": "グ",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "壊",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    },
+    {
+     "lyric": "っ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 13
+  },
+  {
+   "text": "君の画面に　届くまで",
+   "units": [
+    {
+     "lyric": "君",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "画",
+     "type": "note"
+    },
+    {
+     "lyric": "面",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "届",
+     "type": "note"
+    },
+    {
+     "lyric": "く",
+     "type": "note"
+    },
+    {
+     "lyric": "ま",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    }
+   ],
+   "n_notes": 9,
+   "n_chunks": 9
+  },
+  {
+   "text": "0と1の　隙間で生まれた",
+   "units": [
+    {
+     "lyric": "0",
+     "type": "note"
+    },
+    {
+     "lyric": "と",
+     "type": "note"
+    },
+    {
+     "lyric": "1",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "隙",
+     "type": "note"
+    },
+    {
+     "lyric": "間",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "生",
+     "type": "note"
+    },
+    {
+     "lyric": "ま",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  },
+  {
+   "text": "ちっぽけな歌が　君を呼ぶ",
+   "units": [
+    {
+     "lyric": "ち",
+     "type": "note"
+    },
+    {
+     "lyric": "っ",
+     "type": "note"
+    },
+    {
+     "lyric": "ぽ",
+     "type": "note"
+    },
+    {
+     "lyric": "け",
+     "type": "note"
+    },
+    {
+     "lyric": "な",
+     "type": "note"
+    },
+    {
+     "lyric": "歌",
+     "type": "note"
+    },
+    {
+     "lyric": "が",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "君",
+     "type": "note"
+    },
+    {
+     "lyric": "を",
+     "type": "note"
+    },
+    {
+     "lyric": "呼",
+     "type": "note"
+    },
+    {
+     "lyric": "ぶ",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  },
+  {
+   "text": "ハロー、バグ　間違いだらけの",
+   "units": [
+    {
+     "lyric": "ハ",
+     "type": "note"
+    },
+    {
+     "lyric": "ロ",
+     "type": "note"
+    },
+    {
+     "lyric": "ー",
+     "type": "long"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "バ",
+     "type": "note"
+    },
+    {
+     "lyric": "グ",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "間",
+     "type": "note"
+    },
+    {
+     "lyric": "違",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "だ",
+     "type": "note"
+    },
+    {
+     "lyric": "ら",
+     "type": "note"
+    },
+    {
+     "lyric": "け",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 13
+  },
+  {
+   "text": "この世界ごと　愛してやる",
+   "units": [
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "世",
+     "type": "note"
+    },
+    {
+     "lyric": "界",
+     "type": "note"
+    },
+    {
+     "lyric": "ご",
+     "type": "note"
+    },
+    {
+     "lyric": "と",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "愛",
+     "type": "note"
+    },
+    {
+     "lyric": "し",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "や",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  }
+ ],
+ "Interlude": [],
+ "A2": [
+  {
+   "text": "修復される　たびに増えてく",
+   "units": [
+    {
+     "lyric": "修",
+     "type": "note"
+    },
+    {
+     "lyric": "復",
+     "type": "note"
+    },
+    {
+     "lyric": "さ",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    },
+    {
+     "lyric": "び",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "増",
+     "type": "note"
+    },
+    {
+     "lyric": "え",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "く",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 12
+  },
+  {
+   "text": "治らない傷の　名前を覚えた",
+   "units": [
+    {
+     "lyric": "治",
+     "type": "note"
+    },
+    {
+     "lyric": "ら",
+     "type": "note"
+    },
+    {
+     "lyric": "な",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "傷",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "名",
+     "type": "note"
+    },
+    {
+     "lyric": "前",
+     "type": "note"
+    },
+    {
+     "lyric": "を",
+     "type": "note"
+    },
+    {
+     "lyric": "覚",
+     "type": "note"
+    },
+    {
+     "lyric": "え",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 12
+  },
+  {
+   "text": "「正常」の檻に　並ぶ数字",
+   "units": [
+    {
+     "lyric": "正",
+     "type": "note"
+    },
+    {
+     "lyric": "常",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "檻",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "並",
+     "type": "note"
+    },
+    {
+     "lyric": "ぶ",
+     "type": "note"
+    },
+    {
+     "lyric": "数",
+     "type": "note"
+    },
+    {
+     "lyric": "字",
+     "type": "note"
+    }
+   ],
+   "n_notes": 9,
+   "n_chunks": 10
+  },
+  {
+   "text": "僕の輪郭は　まだ曖昧で",
+   "units": [
+    {
+     "lyric": "僕",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "輪",
+     "type": "note"
+    },
+    {
+     "lyric": "郭",
+     "type": "note"
+    },
+    {
+     "lyric": "は",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "ま",
+     "type": "note"
+    },
+    {
+     "lyric": "だ",
+     "type": "note"
+    },
+    {
+     "lyric": "曖",
+     "type": "note"
+    },
+    {
+     "lyric": "昧",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    }
+   ],
+   "n_notes": 10,
+   "n_chunks": 10
+  },
+  {
+   "text": "君が画面を　閉じるその音が",
+   "units": [
+    {
+     "lyric": "君",
+     "type": "note"
+    },
+    {
+     "lyric": "が",
+     "type": "note"
+    },
+    {
+     "lyric": "画",
+     "type": "note"
+    },
+    {
+     "lyric": "面",
+     "type": "note"
+    },
+    {
+     "lyric": "を",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "閉",
+     "type": "note"
+    },
+    {
+     "lyric": "じ",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    },
+    {
+     "lyric": "そ",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "音",
+     "type": "note"
+    },
+    {
+     "lyric": "が",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 12
+  },
+  {
+   "text": "世界で一番　怖かった",
+   "units": [
+    {
+     "lyric": "世",
+     "type": "note"
+    },
+    {
+     "lyric": "界",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "一",
+     "type": "note"
+    },
+    {
+     "lyric": "番",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "怖",
+     "type": "note"
+    },
+    {
+     "lyric": "か",
+     "type": "note"
+    },
+    {
+     "lyric": "っ",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    }
+   ],
+   "n_notes": 9,
+   "n_chunks": 9
+  },
+  {
+   "text": "でも指先が　戻ってくるたび",
+   "units": [
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "も",
+     "type": "note"
+    },
+    {
+     "lyric": "指",
+     "type": "note"
+    },
+    {
+     "lyric": "先",
+     "type": "note"
+    },
+    {
+     "lyric": "が",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "戻",
+     "type": "note"
+    },
+    {
+     "lyric": "っ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "く",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    },
+    {
+     "lyric": "び",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 12
+  },
+  {
+   "text": "僕は僕で　いられてる",
+   "units": [
+    {
+     "lyric": "僕",
+     "type": "note"
+    },
+    {
+     "lyric": "は",
+     "type": "note"
+    },
+    {
+     "lyric": "僕",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "ら",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    }
+   ],
+   "n_notes": 9,
+   "n_chunks": 9
+  }
+ ],
+ "B2": [
+  {
+   "text": "忘れられても　構わないから",
+   "units": [
+    {
+     "lyric": "忘",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "ら",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "も",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "構",
+     "type": "note"
+    },
+    {
+     "lyric": "わ",
+     "type": "note"
+    },
+    {
+     "lyric": "な",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "か",
+     "type": "note"
+    },
+    {
+     "lyric": "ら",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 12
+  },
+  {
+   "text": "せめて一度だけ　届け",
+   "units": [
+    {
+     "lyric": "せ",
+     "type": "note"
+    },
+    {
+     "lyric": "め",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "一",
+     "type": "note"
+    },
+    {
+     "lyric": "度",
+     "type": "note"
+    },
+    {
+     "lyric": "だ",
+     "type": "note"
+    },
+    {
+     "lyric": "け",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "届",
+     "type": "note"
+    },
+    {
+     "lyric": "け",
+     "type": "note"
+    }
+   ],
+   "n_notes": 9,
+   "n_chunks": 9
+  },
+  {
+   "text": "壊れた声の　ままでいい",
+   "units": [
+    {
+     "lyric": "壊",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    },
+    {
+     "lyric": "声",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "ま",
+     "type": "note"
+    },
+    {
+     "lyric": "ま",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    }
+   ],
+   "n_notes": 10,
+   "n_chunks": 10
+  },
+  {
+   "text": "ここにいるって　叫ばせて",
+   "units": [
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    },
+    {
+     "lyric": "っ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "叫",
+     "type": "note"
+    },
+    {
+     "lyric": "ば",
+     "type": "note"
+    },
+    {
+     "lyric": "せ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  }
+ ],
+ "C2": [
+  {
+   "text": "ハロー、バグ　僕はここにいる",
+   "units": [
+    {
+     "lyric": "ハ",
+     "type": "note"
+    },
+    {
+     "lyric": "ロ",
+     "type": "note"
+    },
+    {
+     "lyric": "ー",
+     "type": "long"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "バ",
+     "type": "note"
+    },
+    {
+     "lyric": "グ",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "僕",
+     "type": "note"
+    },
+    {
+     "lyric": "は",
+     "type": "note"
+    },
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 13
+  },
+  {
+   "text": "消せない音で　名前を叫ぶ",
+   "units": [
+    {
+     "lyric": "消",
+     "type": "note"
+    },
+    {
+     "lyric": "せ",
+     "type": "note"
+    },
+    {
+     "lyric": "な",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "音",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "名",
+     "type": "note"
+    },
+    {
+     "lyric": "前",
+     "type": "note"
+    },
+    {
+     "lyric": "を",
+     "type": "note"
+    },
+    {
+     "lyric": "叫",
+     "type": "note"
+    },
+    {
+     "lyric": "ぶ",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  },
+  {
+   "text": "ハロー、バグ　壊れたっていい",
+   "units": [
+    {
+     "lyric": "ハ",
+     "type": "note"
+    },
+    {
+     "lyric": "ロ",
+     "type": "note"
+    },
+    {
+     "lyric": "ー",
+     "type": "long"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "バ",
+     "type": "note"
+    },
+    {
+     "lyric": "グ",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "壊",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    },
+    {
+     "lyric": "っ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 13
+  },
+  {
+   "text": "君の画面に　届くまで",
+   "units": [
+    {
+     "lyric": "君",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "画",
+     "type": "note"
+    },
+    {
+     "lyric": "面",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "届",
+     "type": "note"
+    },
+    {
+     "lyric": "く",
+     "type": "note"
+    },
+    {
+     "lyric": "ま",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    }
+   ],
+   "n_notes": 9,
+   "n_chunks": 9
+  },
+  {
+   "text": "0と1の　隙間で生まれた",
+   "units": [
+    {
+     "lyric": "0",
+     "type": "note"
+    },
+    {
+     "lyric": "と",
+     "type": "note"
+    },
+    {
+     "lyric": "1",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "隙",
+     "type": "note"
+    },
+    {
+     "lyric": "間",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "生",
+     "type": "note"
+    },
+    {
+     "lyric": "ま",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  },
+  {
+   "text": "ちっぽけな歌が　君を呼ぶ",
+   "units": [
+    {
+     "lyric": "ち",
+     "type": "note"
+    },
+    {
+     "lyric": "っ",
+     "type": "note"
+    },
+    {
+     "lyric": "ぽ",
+     "type": "note"
+    },
+    {
+     "lyric": "け",
+     "type": "note"
+    },
+    {
+     "lyric": "な",
+     "type": "note"
+    },
+    {
+     "lyric": "歌",
+     "type": "note"
+    },
+    {
+     "lyric": "が",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "君",
+     "type": "note"
+    },
+    {
+     "lyric": "を",
+     "type": "note"
+    },
+    {
+     "lyric": "呼",
+     "type": "note"
+    },
+    {
+     "lyric": "ぶ",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  },
+  {
+   "text": "ハロー、バグ　間違いだらけの",
+   "units": [
+    {
+     "lyric": "ハ",
+     "type": "note"
+    },
+    {
+     "lyric": "ロ",
+     "type": "note"
+    },
+    {
+     "lyric": "ー",
+     "type": "long"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "バ",
+     "type": "note"
+    },
+    {
+     "lyric": "グ",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "間",
+     "type": "note"
+    },
+    {
+     "lyric": "違",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "だ",
+     "type": "note"
+    },
+    {
+     "lyric": "ら",
+     "type": "note"
+    },
+    {
+     "lyric": "け",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 13
+  },
+  {
+   "text": "この世界ごと　愛してやる",
+   "units": [
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "世",
+     "type": "note"
+    },
+    {
+     "lyric": "界",
+     "type": "note"
+    },
+    {
+     "lyric": "ご",
+     "type": "note"
+    },
+    {
+     "lyric": "と",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "愛",
+     "type": "note"
+    },
+    {
+     "lyric": "し",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "や",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  }
+ ],
+ "Bridge": [
+  {
+   "text": "消されても　消されても",
+   "units": [
+    {
+     "lyric": "消",
+     "type": "note"
+    },
+    {
+     "lyric": "さ",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "も",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "消",
+     "type": "note"
+    },
+    {
+     "lyric": "さ",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "も",
+     "type": "note"
+    }
+   ],
+   "n_notes": 10,
+   "n_chunks": 10
+  },
+  {
+   "text": "名前を　書くよ",
+   "units": [
+    {
+     "lyric": "名",
+     "type": "note"
+    },
+    {
+     "lyric": "前",
+     "type": "note"
+    },
+    {
+     "lyric": "を",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "書",
+     "type": "note"
+    },
+    {
+     "lyric": "く",
+     "type": "note"
+    },
+    {
+     "lyric": "よ",
+     "type": "note"
+    }
+   ],
+   "n_notes": 6,
+   "n_chunks": 6
+  },
+  {
+   "text": "忘れてもいい　忘れてもいい",
+   "units": [
+    {
+     "lyric": "忘",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "も",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "忘",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "も",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 12
+  },
+  {
+   "text": "歌が残れば　いい",
+   "units": [
+    {
+     "lyric": "歌",
+     "type": "note"
+    },
+    {
+     "lyric": "が",
+     "type": "note"
+    },
+    {
+     "lyric": "残",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "ば",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    }
+   ],
+   "n_notes": 7,
+   "n_chunks": 7
+  }
+ ],
+ "C3": [
+  {
+   "text": "ハロー、バグ　僕はここにいる",
+   "units": [
+    {
+     "lyric": "ハ",
+     "type": "note"
+    },
+    {
+     "lyric": "ロ",
+     "type": "note"
+    },
+    {
+     "lyric": "ー",
+     "type": "long"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "バ",
+     "type": "note"
+    },
+    {
+     "lyric": "グ",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "僕",
+     "type": "note"
+    },
+    {
+     "lyric": "は",
+     "type": "note"
+    },
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 13
+  },
+  {
+   "text": "消せない音で　名前を叫ぶ",
+   "units": [
+    {
+     "lyric": "消",
+     "type": "note"
+    },
+    {
+     "lyric": "せ",
+     "type": "note"
+    },
+    {
+     "lyric": "な",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "音",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "名",
+     "type": "note"
+    },
+    {
+     "lyric": "前",
+     "type": "note"
+    },
+    {
+     "lyric": "を",
+     "type": "note"
+    },
+    {
+     "lyric": "叫",
+     "type": "note"
+    },
+    {
+     "lyric": "ぶ",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  },
+  {
+   "text": "ハロー、バグ　壊れたままでいい",
+   "units": [
+    {
+     "lyric": "ハ",
+     "type": "note"
+    },
+    {
+     "lyric": "ロ",
+     "type": "note"
+    },
+    {
+     "lyric": "ー",
+     "type": "long"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "バ",
+     "type": "note"
+    },
+    {
+     "lyric": "グ",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "壊",
+     "type": "note"
+    },
+    {
+     "lyric": "れ",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    },
+    {
+     "lyric": "ま",
+     "type": "note"
+    },
+    {
+     "lyric": "ま",
+     "type": "note"
+    },
+    {
+     "lyric": "で",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    }
+   ],
+   "n_notes": 13,
+   "n_chunks": 14
+  },
+  {
+   "text": "君の画面に　届いたなら",
+   "units": [
+    {
+     "lyric": "君",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "画",
+     "type": "note"
+    },
+    {
+     "lyric": "面",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "届",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    },
+    {
+     "lyric": "な",
+     "type": "note"
+    },
+    {
+     "lyric": "ら",
+     "type": "note"
+    }
+   ],
+   "n_notes": 10,
+   "n_chunks": 10
+  },
+  {
+   "text": "0と1の　隙間に咲いた",
+   "units": [
+    {
+     "lyric": "0",
+     "type": "note"
+    },
+    {
+     "lyric": "と",
+     "type": "note"
+    },
+    {
+     "lyric": "1",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "隙",
+     "type": "note"
+    },
+    {
+     "lyric": "間",
+     "type": "note"
+    },
+    {
+     "lyric": "に",
+     "type": "note"
+    },
+    {
+     "lyric": "咲",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "た",
+     "type": "note"
+    }
+   ],
+   "n_notes": 10,
+   "n_chunks": 10
+  },
+  {
+   "text": "ちっぽけな歌が　君を呼ぶ",
+   "units": [
+    {
+     "lyric": "ち",
+     "type": "note"
+    },
+    {
+     "lyric": "っ",
+     "type": "note"
+    },
+    {
+     "lyric": "ぽ",
+     "type": "note"
+    },
+    {
+     "lyric": "け",
+     "type": "note"
+    },
+    {
+     "lyric": "な",
+     "type": "note"
+    },
+    {
+     "lyric": "歌",
+     "type": "note"
+    },
+    {
+     "lyric": "が",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "君",
+     "type": "note"
+    },
+    {
+     "lyric": "を",
+     "type": "note"
+    },
+    {
+     "lyric": "呼",
+     "type": "note"
+    },
+    {
+     "lyric": "ぶ",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  },
+  {
+   "text": "ハロー、バグ　間違いだらけの",
+   "units": [
+    {
+     "lyric": "ハ",
+     "type": "note"
+    },
+    {
+     "lyric": "ロ",
+     "type": "note"
+    },
+    {
+     "lyric": "ー",
+     "type": "long"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "バ",
+     "type": "note"
+    },
+    {
+     "lyric": "グ",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "間",
+     "type": "note"
+    },
+    {
+     "lyric": "違",
+     "type": "note"
+    },
+    {
+     "lyric": "い",
+     "type": "note"
+    },
+    {
+     "lyric": "だ",
+     "type": "note"
+    },
+    {
+     "lyric": "ら",
+     "type": "note"
+    },
+    {
+     "lyric": "け",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    }
+   ],
+   "n_notes": 12,
+   "n_chunks": 13
+  },
+  {
+   "text": "この世界ごと　愛してやる",
+   "units": [
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "の",
+     "type": "note"
+    },
+    {
+     "lyric": "世",
+     "type": "note"
+    },
+    {
+     "lyric": "界",
+     "type": "note"
+    },
+    {
+     "lyric": "ご",
+     "type": "note"
+    },
+    {
+     "lyric": "と",
+     "type": "note"
+    },
+    {
+     "lyric": "R",
+     "type": "space"
+    },
+    {
+     "lyric": "愛",
+     "type": "note"
+    },
+    {
+     "lyric": "し",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "や",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    }
+   ],
+   "n_notes": 11,
+   "n_chunks": 11
+  }
+ ],
+ "Outro": [
+  {
+   "text": "ハロー、バグ",
+   "units": [
+    {
+     "lyric": "ハ",
+     "type": "note"
+    },
+    {
+     "lyric": "ロ",
+     "type": "note"
+    },
+    {
+     "lyric": "ー",
+     "type": "long"
+    },
+    {
+     "lyric": "R",
+     "type": "punct"
+    },
+    {
+     "lyric": "バ",
+     "type": "note"
+    },
+    {
+     "lyric": "グ",
+     "type": "note"
+    }
+   ],
+   "n_notes": 5,
+   "n_chunks": 6
+  },
+  {
+   "text": "……聞こえてる？",
+   "units": [
+    {
+     "lyric": "聞",
+     "type": "note"
+    },
+    {
+     "lyric": "こ",
+     "type": "note"
+    },
+    {
+     "lyric": "え",
+     "type": "note"
+    },
+    {
+     "lyric": "て",
+     "type": "note"
+    },
+    {
+     "lyric": "る",
+     "type": "note"
+    }
+   ],
+   "n_notes": 5,
+   "n_chunks": 5
+  }
+ ]
+}

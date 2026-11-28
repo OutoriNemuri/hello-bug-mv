@@ -1,0 +1,27 @@
+<!doctype html><html><body style="margin:0;background:#000"><canvas id="c"></canvas>
+<script>
+window.testGL = async (w, h) => {
+  const c = document.getElementById('c'); c.width = w; c.height = h;
+  const gl = c.getContext('webgl2', { preserveDrawingBuffer: true, antialias: false, premultipliedAlpha: false, alpha: false });
+  if (!gl) return { ok: false, why: 'no webgl2' };
+  const mk = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
+  const vs = mk(gl.VERTEX_SHADER, '#version 300 es\nin vec2 p; void main(){ gl_Position = vec4(p, 0.0, 1.0); }');
+  const fs = mk(gl.FRAGMENT_SHADER, '#version 300 es\nprecision highp float; out vec4 o; void main(){ o = vec4(0.2, 0.6, 0.9, 1.0); }');
+  const pr = gl.createProgram(); gl.attachShader(pr, vs); gl.attachShader(pr, fs); gl.linkProgram(pr);
+  if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return { ok: false, why: 'link ' + gl.getProgramInfoLog(pr) };
+  gl.useProgram(pr);
+  const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  const loc = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  const t0 = performance.now();
+  gl.drawArrays(gl.TRIANGLES, 0, 3);
+  gl.finish();
+  const gpuMs = performance.now() - t0;
+  const px = new Uint8Array(4); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px);
+  // also time a full-canvas readback (what raw capture costs)
+  const t1 = performance.now();
+  const full = new Uint8Array(w * h * 4); gl.readPixels(0, 0, w, h, gl.RGBA, gl.UNSIGNED_BYTE, full);
+  let nz = 0; for (let i = 0; i < full.length; i += 4000) if (full[i]) nz++;
+  return { ok: true, w, h, lost: gl.isContextLost(), err: gl.getError(), px: Array.from(px), drawMs: +gpuMs.toFixed(1), readbackMs: +(performance.now() - t1).toFixed(1), nz };
+};
+</script></body></html>
